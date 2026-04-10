@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(stitch-design)",
+      "Bash(mcp__stitch__list_projects:*)"
+    ]
+  }
+}

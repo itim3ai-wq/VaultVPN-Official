@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pricing Hub | VaultVPN</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline": "#859399",
+                    "on-primary-container": "#00566a",
+                    "surface-container-high": "#262a31",
+                    "secondary-container": "#184f60",
+                    "tertiary": "#ffd59c",
+                    "surface-container-lowest": "#0a0e14",
+                    "primary-fixed-dim": "#4cd6ff",
+                    "primary": "#a4e6ff",
+                    "on-tertiary-container": "#6b4700",
+                    "surface-tint": "#4cd6ff",
+                    "on-background": "#dfe2eb",
+                    "on-tertiary-fixed-variant": "#624000",
+                    "on-secondary-fixed-variant": "#154d5d",
+                    "surface-dim": "#10141a",
+                    "tertiary-fixed-dim": "#ffba49",
+                    "on-secondary": "#003543",
+                    "on-secondary-container": "#8ec0d3",
+                    "surface-container-highest": "#31353c",
+                    "on-error": "#690005",
+                    "secondary-fixed-dim": "#9ccee2",
+                    "inverse-primary": "#00677f",
+                    "surface-container-low": "#181c22",
+                    "on-tertiary": "#442b00",
+                    "on-secondary-fixed": "#001f28",
+                    "on-primary-fixed": "#001f28",
+                    "tertiary-container": "#feb127",
+                    "on-tertiary-fixed": "#291800",
+                    "on-surface": "#dfe2eb",
+                    "secondary": "#9ccee2",
+                    "error-container": "#93000a",
+                    "error": "#ffb4ab",
+                    "surface-bright": "#353940",
+                    "surface": "#10141a",
+                    "primary-container": "#00d1ff",
+                    "on-error-container": "#ffdad6",
+                    "surface-variant": "#31353c",
+                    "outline-variant": "#3c494e",
+                    "on-primary-fixed-variant": "#004e60",
+                    "on-primary": "#003543",
+                    "primary-fixed": "#b7eaff",
+                    "on-surface-variant": "#bbc9cf",
+                    "background": "#10141a",
+                    "secondary-fixed": "#b8eafe",
+                    "inverse-on-surface": "#2d3137",
+                    "tertiary-fixed": "#ffddb1",
+                    "surface-container": "#1c2026",
+                    "inverse-surface": "#dfe2eb"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Manrope"],
+                    "label": ["Space Grotesk"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #0A0E14;
+            color: #DFE2EB;
+            font-family: 'Manrope', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .mesh-gradient {
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(0, 209, 255, 0.05) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(164, 230, 255, 0.05) 0px, transparent 50%);
+        }
+        .glass-card {
+            background: rgba(24, 28, 34, 0.6);
+            backdrop-filter: blur(20px);
+            border-top: 1px solid rgba(164, 230, 255, 0.1);
+        }
+        .glow-accent {
+            box-shadow: 0 0 40px rgba(0, 209, 255, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-surface-container-lowest min-h-screen selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#0A0E14]/80 backdrop-blur-xl shadow-[0_8px_32px_rgba(0,0,0,0.5)] flex justify-between items-center px-8 py-4 max-w-full font-['Space_Grotesk'] tracking-tight">
+<a href="index.html" class="text-2xl font-bold tracking-tighter text-cyan-400">VaultVPN</a>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-slate-400 hover:text-slate-100 transition-colors" href="dashboard.html">Network</a>
+<a class="text-slate-400 hover:text-slate-100 transition-colors" href="#">Security</a>
+<a class="text-cyan-400 border-b-2 border-cyan-400 pb-1" href="pricing.html">Pricing</a>
+<a class="text-slate-400 hover:text-slate-100 transition-colors" href="#">Support</a>
+</div>
+<div class="flex items-center space-x-6">
+<button class="material-symbols-outlined text-slate-400 hover:text-cyan-400 transition-all active:scale-95" data-icon="account_balance_wallet">account_balance_wallet</button>
+<a href="dashboard.html" class="bg-primary-container text-on-primary-container px-6 py-2 rounded-xl font-bold hover:bg-white/5 transition-all duration-300 active:opacity-80 scale-95 md:scale-100">Get Access</a>
+</div>
+</nav>
+<main class="pt-32 pb-24 px-6 md:px-12 mesh-gradient">
+<!-- Hero Section -->
+<header class="max-w-7xl mx-auto mb-20">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-8">
+<div class="max-w-2xl">
+<span class="font-label text-primary uppercase tracking-[0.3em] text-[10px] mb-4 block">Access Control Protocols</span>
+<h1 class="font-headline text-5xl md:text-7xl font-bold tracking-tighter text-on-background leading-tight">
+                        Select Your <span class="text-primary-container">Access Tier</span>
+</h1>
+</div>
+<p class="font-body text-xl text-outline max-w-sm border-l border-outline-variant pl-6 py-2">
+                    Military-grade sovereignty at every level. Engineered for the digital sentinel.
+                </p>
+</div>
+</header>
+<!-- Pricing Bento Grid -->
+<section class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 mb-32">
+<!-- Tier 1: Essentials -->
+<div class="glass-card p-10 rounded-xl flex flex-col justify-between group hover:bg-surface-container-low transition-all duration-500">
+<div>
+<div class="font-label text-outline text-xs tracking-widest mb-8">ESSENTIALS</div>
+<div class="flex items-baseline gap-1 mb-6">
+<span class="font-headline text-5xl font-bold text-on-background">$0</span>
+<span class="text-outline text-sm">/mo</span>
+</div>
+<ul class="space-y-4 mb-12">
+<li class="flex items-center gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="check_circle">check_circle</span>
+                            1 Device
+                        </li>
+<li class="flex items-center gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="check_circle">check_circle</span>
+                            Basic Encryption
+                        </li>
+<li class="flex items-center gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="check_circle">check_circle</span>
+                            Community Support
+                        </li>
+</ul>
+</div>
+<button class="w-full py-4 rounded-xl border border-outline-variant text-on-background font-bold hover:bg-white/5 transition-all">Initialize Basic</button>
+</div>
+<!-- Tier 2: Elite -->
+<div class="glass-card p-10 rounded-xl flex flex-col justify-between glow-accent relative border-primary/20 bg-surface-container-low scale-105 z-10">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary-container text-on-primary-container px-4 py-1 rounded-full text-[10px] font-black tracking-widest uppercase shadow-lg shadow-primary-container/20">
+                    Most Popular
+                </div>
+<div>
+<div class="font-label text-primary text-xs tracking-widest mb-8">ELITE</div>
+<div class="flex items-baseline gap-1 mb-6">
+<span class="font-headline text-5xl font-bold text-on-background">$9.99</span>
+<span class="text-outline text-sm">/mo</span>
+</div>
+<ul class="space-y-4 mb-12">
+<li class="flex items-center gap-3 text-sm text-on-background">
+<span class="material-symbols-outlined text-primary-container text-sm" data-icon="verified">verified</span>
+                            5 Devices
+                        </li>
+<li class="flex items-center gap-3 text-sm text-on-background">
+<span class="material-symbols-outlined text-primary-container text-sm" data-icon="verified">verified</span>
+                            WireGuard Protocol
+                        </li>
+<li class="flex items-center gap-3 text-sm text-on-background">
+<span class="material-symbols-outlined text-primary-container text-sm" data-icon="verified">verified</span>
+                            Priority Support
+                        </li>
+<li class="flex items-center gap-3 text-sm text-on-background">
+<span class="material-symbols-outlined text-primary-container text-sm" data-icon="verified">verified</span>
+                            90+ Global Locations
+                        </li>
+</ul>
+</div>
+<button class="w-full py-4 rounded-xl bg-primary-container text-on-primary-container font-black hover:opacity-90 transition-all shadow-lg shadow-primary-container/10">Authorize Access</button>
+</div>
+<!-- Tier 3: Command -->
+<div class="glass-card p-10 rounded-xl flex flex-col justify-between group hover:bg-surface-container-low transition-all duration-500">
+<div>
+<div class="font-label text-outline text-xs tracking-widest mb-8">COMMAND</div>
+<div class="flex items-baseline gap-1 mb-6">
+<span class="font-headline text-5xl font-bold text-on-background">Custom</span>
+</div>
+<ul class="space-y-4 mb-12">
+<li class="flex items-center gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="check_circle">check_circle</span>
+                            Unlimited Devices
+                        </li>
+<li class="flex items-center gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="check_circle">check_circle</span>
+                            Custom Infrastructure
+                        </li>
+<li class="flex items-center gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="check_circle">check_circle</span>
+                            Dedicated Account Manager
+                        </li>
+<li class="flex items-center gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="check_circle">check_circle</span>
+                            Audit Logs
+                        </li>
+</ul>
+</div>
+<button class="w-full py-4 rounded-xl border border-outline-variant text-on-background font-bold hover:bg-white/5 transition-all">Request Protocol</button>
+</div>
+</section>
+<!-- Technical Comparison -->
+<section class="max-w-5xl mx-auto overflow-hidden">
+<div class="text-center mb-16">
+<h2 class="font-headline text-3xl font-bold text-on-background mb-4">Technical Comparison</h2>
+<div class="w-12 h-1 bg-primary-container mx-auto"></div>
+</div>
+<div class="bg-surface-container-low/40 rounded-xl p-1 overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="font-label text-[10px] tracking-widest text-outline uppercase">
+<th class="p-8 border-b border-white/5">Parameter</th>
+<th class="p-8 border-b border-white/5">Essentials</th>
+<th class="p-8 border-b border-white/5 text-primary-container">Elite</th>
+<th class="p-8 border-b border-white/5">Command</th>
+</tr>
+</thead>
+<tbody class="font-body">
+<tr class="group hover:bg-white/5 transition-colors">
+<td class="p-8 text-on-background font-semibold border-b border-white/5">Encryption Protocols</td>
+<td class="p-8 text-outline border-b border-white/5">IKEv2</td>
+<td class="p-8 text-on-background border-b border-white/5">WireGuard, OpenVPN, IKEv2</td>
+<td class="p-8 text-on-background border-b border-white/5">Custom + Full Stack</td>
+</tr>
+<tr class="group hover:bg-white/5 transition-colors">
+<td class="p-8 text-on-background font-semibold border-b border-white/5">Server Count</td>
+<td class="p-8 text-outline border-b border-white/5">500+</td>
+<td class="p-8 text-on-background border-b border-white/5">6500+</td>
+<td class="p-8 text-on-background border-b border-white/5">Dedicated Bare Metal</td>
+</tr>
+<tr class="group hover:bg-white/5 transition-colors">
+<td class="p-8 text-on-background font-semibold">Multi-Hop Availability</td>
+<td class="p-8 text-outline">
+<span class="material-symbols-outlined text-error/40" data-icon="close">close</span>
+</td>
+<td class="p-8 text-primary-container">
+<span class="material-symbols-outlined" data-icon="check" data-weight="fill">check</span>
+</td>
+<td class="p-8 text-on-background">
+<span class="material-symbols-outlined" data-icon="check" data-weight="fill">check</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- Visual Anchor: Sentinel Pattern -->
+<div class="max-w-7xl mx-auto mt-32 relative h-96 rounded-3xl overflow-hidden group">
+<img alt="Cybersecurity node visualization" class="w-full h-full object-cover opacity-20 group-hover:opacity-30 transition-opacity duration-700" data-alt="Abstract server room visualization with cyan neon lines and glowing digital interface data points in dark space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfOLF_e61hpBRE0e73oQGknJ8OI6IfLZDDROdUKyT4MdXVYNhILXZgAyv5faCYMhUatICL0xHdJ9cihA4ekbcNu7Wh35jNXtU8dKd3A3FioS0iFcU_8b0jkC_MJVmZfGu88PeXiAp5vbEutwZ5xWewgIpO2qJMMpC34o_N-RTr79hZkohUltRPe3JBkQu1qrrAInQ3lJd0yUhHSHMQIeIYbbeJXVEI3pbfglZcSTxd_nRgIWvEt_BJBcIAP8xJmH4sbxGUTdiw4QA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent"></div>
+<div class="absolute inset-0 flex flex-col items-center justify-center text-center p-12">
+<h3 class="font-headline text-4xl font-bold text-on-background mb-6">Secure Your Digital Perimeter</h3>
+<p class="text-outline max-w-lg mb-10">VaultVPN utilizes kernel-level hardening to ensure your data remains your property. Deploy the obsidian shield today.</p>
+<button class="bg-primary text-on-primary px-10 py-4 rounded-xl font-black uppercase tracking-widest text-sm hover:scale-105 transition-transform active:scale-95">Deploy Sentinel</button>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#0A0E14] w-full border-t border-white/5 flex flex-col md:flex-row justify-between items-center px-12 py-10 font-['Space_Grotesk'] uppercase text-[10px] tracking-widest">
+<div class="mb-6 md:mb-0">
+<div class="text-lg font-black text-slate-100 mb-2">VaultVPN</div>
+<p class="text-slate-500">© 2024 VaultVPN. Secure Sentinel Protocols Active.</p>
+</div>
+<div class="flex space-x-8">
+<a class="text-slate-500 hover:text-cyan-300 transition-colors opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="text-slate-500 hover:text-cyan-300 transition-colors opacity-80 hover:opacity-100" href="#">Terms of Service</a>
+<a class="text-slate-500 hover:text-cyan-300 transition-colors opacity-80 hover:opacity-100" href="#">Infrastructure</a>
+<a class="text-slate-500 hover:text-cyan-300 transition-colors opacity-80 hover:opacity-100" href="#">Audit Logs</a>
+</div>
+</footer>
+</body></html>
