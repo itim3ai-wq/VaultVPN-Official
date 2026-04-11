@@ -1,8 +1,1 @@
-{
-  "permissions": {
-    "allow": [
-      "Skill(stitch-design)",
-      "Bash(mcp__stitch__list_projects:*)"
-    ]
-  }
-}
+{'permissions': {'allow': ['Skill(stitch-design)', 'Skill(design-md)', 'Skill(enhance-prompt)', 'Skill(react-components)', 'Skill(remotion)', 'Skill(shadcn-ui)', 'Skill(stitch-loop)', 'Skill(taste-design)', 'Bash(mcp__stitch__list_projects:*)', 'Bash(npx skills:*)']}}
